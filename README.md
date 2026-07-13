@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/HermesRelpy.png" alt="Hermes Agent Demo" width="100%">
+</p>
+
+<p align="center">
   <img src="assets/banner.png" alt="Hermes Agent" width="100%">
 </p>
 

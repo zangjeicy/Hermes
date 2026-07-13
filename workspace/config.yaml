@@ -2,7 +2,7 @@
 # - key 从环境变量 MINIMAX_API_KEY 读取（不写入此文件，随源码走的只有结构）
 # - base_url 走国内端点 api.minimaxi.com（阿里云直连，不经代理）
 model:
-  provider: custom
+  provider: openai-api
   default: Qwen/Qwen3-32B
   base_url: https://api.siliconflow.cn/v1
 
